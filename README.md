@@ -18,6 +18,7 @@ A curated collection of AI/ML projects demonstrating expertise across LLMs, NLP,
 
 | Project | Description | Key Technologies |
 |---------|-------------|-----------------|
+| [Prophet Forecasting](time-series/prophet-forecasting/) | Time series forecasting using Facebook Prophet with Azure ML pipeline | Prophet, Azure ML, MLflow, pandas |
 
 ### Data Analysis
 
