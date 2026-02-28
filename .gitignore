@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+env/
+.env/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+
+# Vector databases
+vector_db/
+
+# ML model binaries
+*.h5
+
+# IDE
+.vscode/
+.idea/
+
+# Azure ML
+.amltmp
+.amltemp
+.ipynb_aml_checkpoints/
+
+# Data artifacts
+*.csv
+*.parquet
+*.pkl
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
