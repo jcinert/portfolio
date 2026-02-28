@@ -185,13 +185,25 @@ def _hash_file_tree(root: Path) -> str:
 # ---------------------------------------------------------------------------
 
 def check_kebab_case_naming(root: Path) -> CheckResult:
-    """Property 1: All directory names must be lowercase kebab-case."""
+    """Property 1: All category and project directory names must be lowercase kebab-case.
+
+    Per Requirement 2.6, this applies to category folders and project folders
+    (top two levels). Internal project subdirectories are not required to be
+    kebab-case as they may follow the conventions of the original source code.
+    """
     result = CheckResult(name="Property 1: Kebab-case folder naming", passed=True)
     for d in _iter_dirs(root):
+        rel = d.relative_to(root)
+        # Only check category dirs (depth 1) and project dirs (depth 2)
+        # Skip scripts/ and other non-category top-level dirs
+        if rel.parts[0] in ROOT_NON_CATEGORY:
+            continue
+        depth = len(rel.parts)
+        if depth > 2:
+            continue
         name = d.name
         if not KEBAB_CASE_RE.match(name):
             result.passed = False
-            rel = d.relative_to(root)
             result.details.append(f"Non-kebab-case directory: {rel}")
     return result
 
@@ -318,6 +330,11 @@ def check_no_excluded_files(root: Path) -> CheckResult:
     for item in _iter_all_items(root):
         name = item.name
         rel = item.relative_to(root)
+
+        # Skip the scripts directory — it's tooling, not portfolio content
+        rel_parts = rel.parts
+        if rel_parts and rel_parts[0] == "scripts":
+            continue
 
         # Check exact-match excluded names
         if name in EXCLUDED_NAMES:
@@ -507,6 +524,12 @@ def check_no_forbidden_terms(root: Path) -> CheckResult:
     for item in _iter_all_items(root):
         rel = item.relative_to(root)
 
+        # Skip the scripts directory — it legitimately contains forbidden terms
+        # as constants for the validation/anonymization logic itself.
+        rel_parts = rel.parts
+        if rel_parts and rel_parts[0] == "scripts":
+            continue
+
         # Check file/folder names for name-level forbidden terms
         name_lower = item.name.lower()
         for term in FORBIDDEN_NAME_TERMS:
@@ -544,6 +567,7 @@ def check_no_forbidden_terms(root: Path) -> CheckResult:
                             break
 
     return result
+
 
 
 def check_category_structure(root: Path) -> CheckResult:

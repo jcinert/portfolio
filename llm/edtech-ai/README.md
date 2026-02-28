@@ -35,7 +35,7 @@ uv run python main.py
 ├── .env_sample
 ├── CCSS_AIStudent.py
 ├── CCSS_AITeacher.py
-├── CCSS_Assessment_Generator.py
+├── CCSS_Generator.py
 ├── CCSS_BatchQA.py
 ├── config_qa.json
 ├── config.json

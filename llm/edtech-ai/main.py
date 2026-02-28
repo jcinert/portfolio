@@ -1,5 +1,5 @@
 import logging
-from CCSS_Assessment_Generator import AssessmentGenerator
+from CCSS_Generator import AssessmentGenerator
 from CCSS_AIStudent import AIStudent
 from CCSS_AITeacher import AITeacher
 
