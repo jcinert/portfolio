@@ -13,6 +13,7 @@ A curated collection of AI/ML projects demonstrating expertise across LLMs, NLP,
 
 | Project | Description | Key Technologies |
 |---------|-------------|-----------------|
+| [Topic Modeling Tweets](nlp/topic-modeling-tweets/) | NLP topic modeling using BERTopic and LLM-based approaches | BERTopic, OpenAI, Transformers, scikit-learn |
 
 ### Time Series
 

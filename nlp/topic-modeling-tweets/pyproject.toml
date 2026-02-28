@@ -1,0 +1,17 @@
+[project]
+name = "topic-modeling-tweets"
+version = "0.1.0"
+description = "NLP topic modeling on tweets using BERTopic and LLM-based approaches"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyter>=1.0",
+    "bertopic>=0.15",
+    "openai>=1.0",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "scikit-learn>=1.2",
+    "transformers>=4.30",
+    "networkx>=3.0",
+    "python-dotenv>=1.0",
+]
