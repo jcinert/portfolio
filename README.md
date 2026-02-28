@@ -20,6 +20,7 @@ A curated collection of AI/ML projects demonstrating expertise across LLMs, NLP,
 |---------|-------------|-----------------|
 | [Prophet Forecasting](time-series/prophet-forecasting/) | Time series forecasting using Facebook Prophet with Azure ML pipeline | Prophet, Azure ML, MLflow, pandas |
 | [Synthetic Time Series](time-series/synthetic-time-series/) | Synthetic time series data generation using TimeGAN | TensorFlow, NumPy, pandas, scikit-learn |
+| [Bitcoin Price Prediction](time-series/bitcoin-price-prediction/) | LSTM-based Bitcoin price prediction with Azure ML pipeline | TensorFlow, LSTM, Azure ML, pandas, yfinance |
 
 ### Data Analysis
 
