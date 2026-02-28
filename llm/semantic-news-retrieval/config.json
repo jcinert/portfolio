@@ -1,0 +1,75 @@
+{
+    "debug": true,
+    "json_logging": false,
+    "transcript_file_path": "transcripts",
+    "vector_db": {
+        "use_offline_vector_db": true,
+        "context_source": "file",
+        "vector_db_path": "vector_db",
+        "retriever_search_type": "similarity",
+        "retriever_num_docs": 5,
+        "collection_name": "news_articles"
+    },
+    "document_loading": {
+        "data_path": "data/raw",
+        "processed_data_path": "data/processed",
+        "parquet_file": "0000.parquet",
+        "file_types": [
+            "parquet"
+        ],
+        "chunk_size": 1000,
+        "chunk_overlap": 200,
+        "max_documents": 1000,
+        "use_multithreading": true,
+        "preserve_metadata": true
+    },
+    "embedding": {
+        "provider": "azure",
+        "azure_embedding_deployment": "text-embedding-3-large",
+        "chunk_size": 16,
+        "max_retries": 3,
+        "manual_max_retries": 2,
+        "manual_retry_delay_seconds": 10
+    },
+    "retrieval": {
+        "default_k": 5,
+        "max_k": 20,
+        "similarity_threshold": 0.7,
+        "enable_reranking": false
+    },
+    "api": {
+        "host": "0.0.0.0",
+        "port": 8000,
+        "reload": false,
+        "workers": 1,
+        "cors_origins": [
+            "*"
+        ],
+        "rate_limit": {
+            "requests_per_minute": 60,
+            "burst_size": 10
+        }
+    },
+    "llm": {
+        "provider": "azure",
+        "azure_llm_deployment": "gpt-4.1-mini",
+        "temperature": 0.3,
+        "max_tokens": 50
+    },
+    "evaluation": {
+        "data_path": "data/evaluation",
+        "golden_set_file": "golden_set.jsonl",
+        "generation": {
+            "default_num_samples": 20,
+            "random_seed": 42,
+            "max_query_length": 50
+        }
+    },
+    "logging": {
+        "level": "INFO",
+        "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+        "file": "logs/retrieval_system.log",
+        "max_size": "10MB",
+        "backup_count": 5
+    }
+}

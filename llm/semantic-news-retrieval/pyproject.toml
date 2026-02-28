@@ -1,0 +1,16 @@
+[project]
+name = "semantic-news-retrieval"
+version = "0.1.0"
+description = "Semantic news retrieval system using Azure OpenAI, ChromaDB, and FastAPI"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.1",
+    "langchain-openai>=0.1",
+    "langchain-chroma>=0.1",
+    "chromadb>=0.4",
+    "fastapi>=0.100",
+    "uvicorn>=0.24",
+    "python-dotenv>=1.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+]
