@@ -1,0 +1,10 @@
+{
+    "use_offline_vector_db":true,
+    "vector_db_path":"C:\\Github_Projects\\Experiments\\LLM\\RAG\\Chat_with_PythonSDK\\vector_db",
+    "data_file":"C:\\Github_Projects\\Experiments\\LLM\\RAG\\Chat_with_PythonSDK\\evaluate\\questions_batch.json",
+    "qa_output_file":"C:\\Github_Projects\\Experiments\\LLM\\RAG\\Chat_with_PythonSDK\\evaluate\\output_qa.json",
+    "debug":true,
+    "qa_debug_file_path":"C:\\Github_Projects\\Experiments\\LLM\\RAG\\Chat_with_PythonSDK\\evaluate\\transcripts_qa\\output_qa_debug.json",
+    "run_single_example":false,
+    "max_retries_on_error":3
+}
