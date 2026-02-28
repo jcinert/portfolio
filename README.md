@@ -8,6 +8,7 @@ A curated collection of AI/ML projects demonstrating expertise across LLMs, NLP,
 
 | Project | Description | Key Technologies |
 |---------|-------------|-----------------|
+| [EdTech AI](llm/edtech-ai/) | Common Core Standards assessment generation using Azure OpenAI | Azure OpenAI, Python |
 
 ### NLP
 

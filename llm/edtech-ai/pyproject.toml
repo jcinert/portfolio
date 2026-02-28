@@ -1,0 +1,9 @@
+[project]
+name = "edtech-ai"
+version = "0.1.0"
+description = "Common Core Standards assessment generation and evaluation using Azure OpenAI"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+]
