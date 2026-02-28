@@ -9,6 +9,7 @@ A curated collection of AI/ML projects demonstrating expertise across LLMs, NLP,
 | Project | Description | Key Technologies |
 |---------|-------------|-----------------|
 | [EdTech AI](llm/edtech-ai/) | Common Core Standards assessment generation using Azure OpenAI | Azure OpenAI, Python |
+| [RAG Chat with Local Files](llm/rag-chat-local-files/) | RAG chatbot for local documentation using Google Gemini and ChromaDB | Google Gemini, LangChain, ChromaDB, Streamlit |
 
 ### NLP
 

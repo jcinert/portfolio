@@ -1,0 +1,13 @@
+[project]
+name = "rag-chat-local-files"
+version = "0.1.0"
+description = "RAG chatbot for local files using Google Gemini, LangChain, and ChromaDB"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.1",
+    "langchain-google-genai>=1.0",
+    "langchain-chroma>=0.1",
+    "chromadb>=0.4",
+    "streamlit>=1.30",
+    "python-dotenv>=1.0",
+]
