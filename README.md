@@ -23,6 +23,7 @@ A curated collection of AI/ML projects demonstrating expertise across LLMs, NLP,
 
 | Project | Description | Key Technologies |
 |---------|-------------|-----------------|
+| [Process Mining](data-analysis/process-mining/) | Exploratory data analysis and synthetic data analysis for process mining | Python, pandas, Matplotlib, Seaborn |
 
 ## Tech Stack
 
