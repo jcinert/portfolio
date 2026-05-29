@@ -17,6 +17,11 @@ vector_db/
 
 # ML model binaries
 *.h5
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
 
 # IDE
 .vscode/
